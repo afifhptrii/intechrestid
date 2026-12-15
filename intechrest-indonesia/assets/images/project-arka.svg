@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Arka Studio design system cover art">
+  <defs>
+    <linearGradient id="ar-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF7EE"/><stop offset="1" stop-color="#E4D6BE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#ar-bg)"/>
+  <!-- token swatches -->
+  <g>
+    <rect x="80" y="80" width="120" height="120" rx="20" fill="#D87355"/>
+    <rect x="230" y="80" width="120" height="120" rx="20" fill="#8B865C"/>
+    <rect x="380" y="80" width="120" height="120" rx="60" fill="#0F1B36"/>
+    <rect x="530" y="80" width="120" height="120" rx="60" fill="none" stroke="#B95539" stroke-width="5"/>
+    <rect x="80" y="230" width="120" height="120" rx="60" fill="none" stroke="#66613F" stroke-width="5"/>
+    <rect x="230" y="230" width="120" height="120" rx="20" fill="#D3BBA3"/>
+    <rect x="380" y="230" width="120" height="120" rx="20" fill="none" stroke="#0F1B36" stroke-width="5" stroke-dasharray="12 9"/>
+    <rect x="530" y="230" width="120" height="120" rx="20" fill="#D87355" opacity="0.35"/>
+  </g>
+  <!-- type scale lines -->
+  <g stroke="#0F1B36" stroke-linecap="round" fill="none">
+    <path d="M80 420 h180" stroke-width="16" opacity="0.85"/>
+    <path d="M290 424 h110" stroke-width="12" opacity="0.6"/>
+    <path d="M424 428 h70" stroke-width="9" opacity="0.45"/>
+    <path d="M514 430 h50" stroke-width="7" opacity="0.3"/>
+    <path d="M584 432 h36" stroke-width="5" opacity="0.2"/>
+  </g>
+  <!-- layout blueprint -->
+  <g transform="translate(680,80)" stroke="#8B865C" stroke-width="3" fill="none" opacity="0.8">
+    <rect width="90" height="270" rx="10"/>
+    <path d="M0 90 h90 M0 180 h90 M0 230 h90"/>
+    <circle cx="45" cy="60" r="14"/>
+  </g>
+  <!-- cursor -->
+  <g transform="translate(430,180)">
+    <path d="M0 0 l14 42 10-12 8 22 8-4-8-22 14-4z" fill="#0F1B36"/>
+  </g>
+</svg>

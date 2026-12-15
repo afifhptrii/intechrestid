@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Sagara fleet IoT tracker cover art">
+  <defs>
+    <linearGradient id="sg-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F1B36"/><stop offset="1" stop-color="#1A2946"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sg-bg)"/>
+  <!-- grid -->
+  <g stroke="#E9DCC2" stroke-opacity="0.08" stroke-width="1.5">
+    <path d="M0 100h800M0 200h800M0 300h800M0 400h800"/>
+    <path d="M100 0v500M200 0v500M300 0v500M400 0v500M500 0v500M600 0v500M700 0v500"/>
+  </g>
+  <!-- route -->
+  <path d="M60 420 C 180 420 200 160 330 160 S 480 380 560 300 640 120 740 90"
+        fill="none" stroke="#D87355" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 14"/>
+  <path d="M60 420 C 180 420 200 160 330 160 S 480 380 560 300 640 120 740 90"
+        fill="none" stroke="#D87355" stroke-width="3" stroke-opacity="0.4"/>
+  <!-- pins -->
+  <g>
+    <circle cx="60" cy="420" r="16" fill="#D87355"/><circle cx="60" cy="420" r="6" fill="#0F1B36"/>
+    <circle cx="330" cy="160" r="16" fill="#D3BBA3"/><circle cx="330" cy="160" r="6" fill="#0F1B36"/>
+    <circle cx="560" cy="300" r="16" fill="#D3BBA3"/><circle cx="560" cy="300" r="6" fill="#0F1B36"/>
+    <circle cx="740" cy="90" r="16" fill="#8B865C"/><circle cx="740" cy="90" r="6" fill="#0F1B36"/>
+  </g>
+  <!-- telemetry card -->
+  <g transform="translate(140,60)">
+    <rect width="230" height="130" rx="16" fill="#FBF7EE" opacity="0.97"/>
+    <rect x="20" y="20" width="80" height="10" rx="5" fill="#0F1B36" opacity="0.75"/>
+    <rect x="20" y="46" width="190" height="6" rx="3" fill="#0F1B36" opacity="0.2"/>
+    <rect x="20" y="60" width="150" height="6" rx="3" fill="#0F1B36" opacity="0.2"/>
+    <rect x="20" y="84" width="60" height="24" rx="12" fill="#D87355"/>
+    <rect x="96" y="84" width="60" height="24" rx="12" fill="#8B865C"/>
+    <rect x="172" y="84" width="40" height="24" rx="12" fill="#D3BBA3"/>
+  </g>
+  <!-- truck glyph -->
+  <g transform="translate(470,360)" fill="#E9DCC2">
+    <rect x="0" y="0" width="90" height="46" rx="8"/>
+    <rect x="100" y="14" width="52" height="32" rx="6"/>
+    <circle cx="24" cy="54" r="11"/><circle cx="120" cy="54" r="11"/>
+  </g>
+  <!-- signal waves -->
+  <g stroke="#8B865C" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M700 420 a30 30 0 0 1 42 0"/>
+    <path d="M686 436 a50 50 0 0 1 70 0"/>
+    <path d="M672 452 a70 70 0 0 1 98 0"/>
+  </g>
+</svg>

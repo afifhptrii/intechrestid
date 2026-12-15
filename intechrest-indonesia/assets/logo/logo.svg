@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Intechrest Indonesia logo">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0F1B36"/>
+  <path d="M32 12c11 0 20 9 20 20" stroke="#D3BBA3" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M32 52c-11 0-20-9-20-20" stroke="#8B865C" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="6" fill="#D87355"/>
+  <circle cx="52" cy="32" r="3" fill="#D3BBA3"/>
+  <circle cx="12" cy="32" r="3" fill="#D3BBA3"/>
+</svg>

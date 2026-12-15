@@ -695,7 +695,7 @@
   /* ------------------------------------------------------------------ */
   function statusMeta(value) {
     return BOOKING_STATUSES.filter(function (s) { return s.value === value; })[0] ||
-      { value: value, label: value, color: '#8B865C' };
+      { value: value, label: value, color: '#4E9BD1' };
   }
 
   function categoryName(slug) {

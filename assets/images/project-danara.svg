@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Danara Capital security hardening cover art">
   <defs>
     <linearGradient id="dn-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1A2946"/><stop offset="1" stop-color="#0F1B36"/>
+      <stop offset="0" stop-color="#22365C"/><stop offset="1" stop-color="#13233F"/>
     </linearGradient>
   </defs>
   <rect width="800" height="500" fill="url(#dn-bg)"/>
   <!-- concentric shield rings -->
-  <g fill="none" stroke="#8B865C" stroke-opacity="0.4">
+  <g fill="none" stroke="#4E9BD1" stroke-opacity="0.4">
     <circle cx="300" cy="250" r="200"/>
     <circle cx="300" cy="250" r="150" stroke-opacity="0.6"/>
-    <circle cx="300" cy="250" r="100" stroke="#D3BBA3" stroke-opacity="0.7" stroke-width="3"/>
+    <circle cx="300" cy="250" r="100" stroke="#7EC8E3" stroke-opacity="0.7" stroke-width="3"/>
   </g>
   <!-- shield -->
   <g transform="translate(300,250)">
     <path d="M0 -70 L55 -45 V5 C55 45 30 70 0 88 C-30 70 -55 45 -55 5 V-45 Z"
-          fill="#8B865C" opacity="0.95"/>
-    <path d="M0 -70 L55 -45 V5 C55 45 30 70 0 88 V-70 Z" fill="#66613F" opacity="0.6"/>
-    <path d="M-22 8 l-14-14 M-22 -6 a22 22 0 1 1 0-30 l14 6" fill="none" stroke="#FBF7EE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="8" cy="-24" r="8" fill="#D87355"/>
+          fill="#4E9BD1" opacity="0.95"/>
+    <path d="M0 -70 L55 -45 V5 C55 45 30 70 0 88 V-70 Z" fill="#2E7CB8" opacity="0.6"/>
+    <path d="M-22 8 l-14-14 M-22 -6 a22 22 0 1 1 0-30 l14 6" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="8" cy="-24" r="8" fill="#F08A6B"/>
   </g>
   <!-- checklist -->
   <g transform="translate(560,120)">
-    <rect width="200" height="180" rx="16" fill="#FBF7EE" opacity="0.96"/>
-    <g stroke="#B95539" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="200" height="180" rx="16" fill="#FFFFFF" opacity="0.96"/>
+    <g stroke="#C9553A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
       <path d="M28 34 l6 6 12-12"/><path d="M28 74 l6 6 12-12"/><path d="M28 114 l6 6 12-12"/><path d="M28 154 l6 6 12-12"/>
     </g>
-    <g fill="#0F1B36" opacity="0.55">
+    <g fill="#13233F" opacity="0.55">
       <rect x="60" y="26" width="110" height="10" rx="5"/>
       <rect x="60" y="66" width="88" height="10" rx="5"/>
       <rect x="60" y="106" width="100" height="10" rx="5"/>
@@ -33,15 +33,15 @@
     </g>
   </g>
   <!-- status dot grid -->
-  <g fill="#D87355" opacity="0.85">
+  <g fill="#F08A6B" opacity="0.85">
     <circle cx="80" cy="80" r="5"/><circle cx="110" cy="80" r="5"/><circle cx="140" cy="80" r="5"/>
-    <circle cx="80" cy="110" r="5"/><circle cx="110" cy="110" r="5" fill="#D3BBA3"/>
-    <circle cx="140" cy="110" r="5" fill="#D3BBA3"/>
-    <circle cx="80" cy="140" r="5" fill="#D3BBA3"/><circle cx="110" cy="140" r="5"/>
-    <circle cx="140" cy="140" r="5" fill="#8B865C"/>
+    <circle cx="80" cy="110" r="5"/><circle cx="110" cy="110" r="5" fill="#7EC8E3"/>
+    <circle cx="140" cy="110" r="5" fill="#7EC8E3"/>
+    <circle cx="80" cy="140" r="5" fill="#7EC8E3"/><circle cx="110" cy="140" r="5"/>
+    <circle cx="140" cy="140" r="5" fill="#4E9BD1"/>
   </g>
   <!-- scan line -->
-  <g stroke="#D3BBA3" stroke-width="2" opacity="0.4">
+  <g stroke="#7EC8E3" stroke-width="2" opacity="0.4">
     <path d="M40 460 h180"/><path d="M60 448 h140" opacity="0.6"/>
   </g>
 </svg>

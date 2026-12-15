@@ -122,14 +122,20 @@ intechrest-indonesia/
     └── logo/               # logo.svg
 ```
 
-### Design system (memo)
+### Design system (memo) — matched to the official Intechrest Instagram branding
 
-| Token      | Value     | Role                                   |
-| ---------- | --------- | -------------------------------------- |
-| Cream      | `#D3BBA3` | ~60% backgrounds (light sections)     |
-| Olive      | `#8B865C` | ~30% surfaces, icons, tags            |
-| Terracotta | `#D87355` | ~10% CTAs and accents (buttons use the deeper `#B95539` for AA contrast) |
-| Ink        | `#0F1B36` | text, dark sections, footer           |
+The palette mirrors the company's Instagram identity: signature sky blue + white +
+charcoal navy, with playful coral accents (as seen across their social media
+portfolio tiles).
+
+| Token           | Value     | Role                                        |
+| --------------- | --------- | ------------------------------------------- |
+| Mist            | `#E8F1F8` | ~60% backgrounds (light sky-tinted)        |
+| Sky             | `#62AEE0` | ~30% surfaces, icons, tags, timeline       |
+| Sky-light       | `#7EC8E3` | signature brand sky — strokes on dark      |
+| Intechrest blue | `#1E5FA8` | ~10% CTAs, links, focus (AA with white)    |
+| Coral           | `#F08A6B` | playful brand accent, demo badges, logo    |
+| Ink             | `#13233F` | charcoal-navy text, dark sections, footer  |
 
 Type: **Playfair Display** for editorial headings, **Inter** for body/UI —
 loaded from Google Fonts with system-font fallbacks.

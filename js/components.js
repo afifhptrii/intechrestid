@@ -172,14 +172,14 @@
   /* Status badge                                                         */
   /* ------------------------------------------------------------------ */
   function statusBadge(value) {
-    var meta = window.Store ? Store.statusMeta(value) : { label: value, color: '#8B865C' };
+    var meta = window.Store ? Store.statusMeta(value) : { label: value, color: '#4E9BD1' };
     var safe = escapeHtml(meta.label);
     return '<span class="status-badge" style="--badge:#' + stripHash(meta.color) + '">' +
       '<span class="status-dot"></span>' + safe + '</span>';
   }
 
   function stripHash(hex) {
-    return String(hex || '8B865C').replace('#', '');
+    return String(hex || '4E9BD1').replace('#', '');
   }
 
   /* ------------------------------------------------------------------ */

@@ -82,7 +82,7 @@
     flex-direction: column;
     align-items: stretch;
     gap: 8px;
-    background: var(--cream-soft);
+    background: var(--mist-soft);
     border-bottom: 1px solid var(--ink-12);
     padding: 20px;
     max-height: calc(100vh - var(--header-h));
@@ -112,7 +112,7 @@
 
   .timeline::before { left: 23px; }
   .timeline-item { grid-template-columns: 48px 1fr; gap: 16px; }
-  .timeline-marker { width: 48px; height: 48px; box-shadow: 0 0 0 4px var(--cream-soft); }
+  .timeline-marker { width: 48px; height: 48px; box-shadow: 0 0 0 4px var(--mist-soft); }
 
   .booking-panel { padding: 24px 18px; }
   .form-row--2 { grid-template-columns: 1fr; }

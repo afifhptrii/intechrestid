@@ -47,10 +47,10 @@
       camera.position.set(0, 0, 8);
 
       var palette = {
-        cream: 0xE9DCC2,
-        olive: 0x8B865C,
-        terra: 0xD87355,
-        ink: 0x0F1B36
+        cream: 0x7EC8E3,
+        olive: 0x4E9BD1,
+        terra: 0xF08A6B,
+        ink: 0x13233F
       };
 
       var group = new window.THREE.Group();

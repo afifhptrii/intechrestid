@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel — Intechrest Indonesia</title>
+  <meta name="description" content="Intechrest Indonesia admin panel demo — manage services, portfolio, microblog, bookings and customers.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0F1B36">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="page-admin">
+
+  <!-- ================= LOGIN VIEW ================= -->
+  <section class="admin-login" id="admin-login-view" aria-labelledby="login-title">
+    <div class="admin-login-card">
+      <div class="login-brand">
+        <svg viewBox="0 0 64 64" width="52" height="52" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="#0F1B36"/>
+          <path d="M32 12c11 0 20 9 20 20" stroke="#D3BBA3" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M32 52c-11 0-20-9-20-20" stroke="#8B865C" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="6" fill="#D87355"/>
+        </svg>
+        <div>
+          <h1 id="login-title">Intechrest Admin</h1>
+          <p>Content & booking management</p>
+        </div>
+      </div>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" autocomplete="username" placeholder="admin@intechrest.id" required>
+          <p class="field-error" data-error-for="login-email"></p>
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <div class="input-group">
+            <input type="password" id="login-password" autocomplete="current-password" placeholder="••••••••" required>
+            <button type="button" class="input-trail" id="login-toggle-pw" aria-label="Show password" aria-pressed="false">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <p class="field-error" data-error-for="login-password"></p>
+        </div>
+
+        <p class="login-error" id="login-error" role="alert" hidden></p>
+
+        <button type="submit" class="btn btn--primary btn--wide" id="login-submit">Sign in to panel</button>
+      </form>
+
+      <div class="login-hint">
+        <strong>Demo credentials</strong>
+        <span>Email: <code>admin@intechrest.id</code></span>
+        <span>Password: <code>demo123</code></span>
+      </div>
+
+      <p class="login-warning">
+        ⚠ Demo authentication runs in the browser only — anyone can read these
+        credentials in the source. Never use this approach in production.
+      </p>
+
+      <a class="login-back" href="index.html">← Back to public website</a>
+    </div>
+  </section>
+
+  <!-- ================= ADMIN SHELL ================= -->
+  <div class="admin-shell" id="admin-shell" hidden>
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Admin navigation">
+      <div class="sidebar-brand">
+        <svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="#0F1B36"/>
+          <path d="M32 12c11 0 20 9 20 20" stroke="#D3BBA3" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M32 52c-11 0-20-9-20-20" stroke="#8B865C" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="6" fill="#D87355"/>
+        </svg>
+        <div><strong>Intechrest</strong><span>Admin Panel</span></div>
+      </div>
+
+      <nav class="sidebar-nav" id="admin-nav">
+        <button type="button" class="side-link is-active" data-view="dashboard">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button type="button" class="side-link" data-view="services">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12.5L12 17.5l9-5"/></svg>
+          <span>Services</span>
+        </button>
+        <button type="button" class="side-link" data-view="portfolio">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 15l5-5 4 4 3-3 5 5"/><circle cx="15.5" cy="8" r="1.6"/></svg>
+          <span>Portfolio</span>
+        </button>
+        <button type="button" class="side-link" data-view="microblog">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="M13.5 6.5l3 3"/></svg>
+          <span>Microblog</span>
+        </button>
+        <button type="button" class="side-link" data-view="bookings">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M3.5 10h17M8 2.5v5M16 2.5v5"/></svg>
+          <span>Bookings</span>
+          <em class="side-badge" id="nav-bookings-badge" hidden></em>
+        </button>
+        <button type="button" class="side-link" data-view="customers">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="M16 5.5a3.5 3.5 0 0 1 0 6.5M17.5 14.7c2.2.6 3.7 2.4 4.3 5"/></svg>
+          <span>Customers</span>
+        </button>
+        <button type="button" class="side-link" data-view="data">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+          <span>Data & Storage</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <a class="side-link side-link--a" href="index.html" target="_blank" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4L10 14"/><path d="M20 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h4"/></svg>
+          <span>View public site</span>
+        </a>
+        <button type="button" class="side-link side-link--danger" id="admin-logout">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3M16 17l5-5-5-5M21 12H9"/></svg>
+          <span>Log out</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button type="button" class="admin-menu-btn" id="admin-menu-toggle" aria-label="Toggle admin navigation" aria-expanded="false">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <h2 class="admin-view-title" id="admin-view-title">Dashboard</h2>
+        <span class="admin-chip" title="Demo mode — data lives in this browser only">Demo mode</span>
+        <div class="admin-user">
+          <span class="admin-avatar" aria-hidden="true">AD</span>
+          <span class="admin-user-name">admin@intechrest.id</span>
+        </div>
+      </header>
+
+      <main class="admin-content" id="admin-content" aria-live="polite">
+        <!-- views rendered by admin.js -->
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root"></div>
+
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/components.js"></script>
+  <script defer src="js/dashboard.js"></script>
+  <script defer src="js/admin.js"></script>
+</body>
+</html>
